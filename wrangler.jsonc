@@ -1,0 +1,17 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "karp-dv-bot",
+	"main": "src/worker.js",
+	"compatibility_date": "2026-10-09",
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "karp-dv",
+			"database_id": "633ade49-28a2-4559-8555-2490f5060b9b",
+			"migrations_dir": "migrations"
+		}
+	]
+}
